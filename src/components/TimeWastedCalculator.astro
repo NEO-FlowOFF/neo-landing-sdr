@@ -53,8 +53,8 @@ const { light = false } = Astro.props;
 
         <!-- Campo 3: Dias/semana -->
         <div class="field-group">
-          <label class="field-label">Dias de atendimento por semana</label>
-          <div class="pill-group" role="radiogroup" aria-label="Dias por semana">
+          <span id="calc-days-label" class="field-label">Dias de atendimento por semana</span>
+          <div class="pill-group" role="radiogroup" aria-labelledby="calc-days-label">
             {[5, 6, 7].map(d => (
               <button
                 type="button"
