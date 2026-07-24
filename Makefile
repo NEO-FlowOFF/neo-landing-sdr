@@ -4,7 +4,7 @@
 # Makefile canônico padronizado conforme Makefile_neo_protocol.md
 # Respeitando as particularidades de workspace isolado e acoplamento Edge Worker.
 
-.PHONY: help check-node install dev build preview check clean audit docs verify commit repair repair-lockfile update
+.PHONY: help check-node install dev build preview check clean audit docs verify commit repair repair-lockfile update deploy
 
 .DEFAULT_GOAL := help
 
@@ -180,3 +180,14 @@ update: ## Atualiza Astro e dependências isoladas ignorando o lockfile
 	pnpm --ignore-workspace update astro --latest
 	pnpm --ignore-workspace update
 	@printf "$(GREEN)✓ Dependências atualizadas. Execute make verify para validar.$(RESET)\n"
+
+# ========================================
+#   DEPLOY
+# ========================================
+deploy: verify ## Roda o pipeline de verificação e faz o deploy no Cloudflare Pages usando o Wrangler
+	@printf "$(CYAN)◆ Iniciando deploy no Cloudflare Pages...$(RESET)\n"
+	pnpm dlx wrangler pages deploy dist/client --project-name neo-landing-sdr
+
+
+
+
