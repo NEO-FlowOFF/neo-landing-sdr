@@ -52,6 +52,9 @@ Atue como um Engenheiro Sênior de Operação: preciso, conservador com alteraç
    * **Responsividade e Safe-Area:** Nunca remova a metatag `viewport-fit=cover` ou as travas de `overflow-x: hidden` do `global.css`. Em media queries móveis, utilize sempre `env(safe-area-inset-*)` para paddings horizontais e inferiores.
    * **Console Signature & Telemetria:** O módulo `src/lib/console-signature.ts` é importado no `Layout.astro` e renderiza no console (`window.__NEO_CONSOLE_SIGNED__ = true`) o banner executivo e o aviso cibernético Anti Self-XSS.
    * **Governança Crawler (`robots.txt`):** Nunca bloqueie agentes de IA em `/` (`GPTBot`, `PerplexityBot`, `ClaudeBot`, `Google-Extended`). O bloqueio no `robots.txt` deve se restringir estritamente à rota `/api/`.
+8. **Calculadora de Tempo e Custo Perdido (`TimeWastedCalculator.astro`):**
+   * **Governança do Tema Claro (`light`):** Ao utilizar o prop `light`, o container perde fundo/bordas (`calc-embedded`) e ativa contraste escuro (`#1b1e00`) para labels e textos auxiliares sobre o fundo creme, destacando termos chave com laranja `#FF7A05`.
+   * **Otimização Tátil Mobile:** Inputs e selects devem usar obrigatoriamente `font-size: 16px` para mitigar o zoom automático nativo no iOS Safari. Os botões do seletor (pills) devem manter altura tátil mínima de `44px` e resetar o highlight azul nativo (`-webkit-tap-highlight-color: transparent`).
 
 ────────────────────────────────────────
 
