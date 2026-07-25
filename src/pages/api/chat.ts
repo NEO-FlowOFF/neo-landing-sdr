@@ -5,12 +5,99 @@ import type { APIRoute } from "astro";
 
 export const prerender = false;
 
+const DEFAULT_AGENT_TIME_ZONE = "America/Sao_Paulo";
+
+function getRuntimeEnvValue(locals: unknown, key: string) {
+  return (
+    (locals as any)?.runtime?.env?.[key] ||
+    (locals as any)?.cloudflare?.env?.[key] ||
+    (import.meta.env as Record<string, string | undefined>)[key] ||
+    process.env[key]
+  );
+}
+
+function getLocalHour(date: Date, timeZone: string) {
+  const hour = new Intl.DateTimeFormat("pt-BR", {
+    timeZone,
+    hour: "2-digit",
+    hour12: false,
+    hourCycle: "h23",
+  }).format(date);
+
+  return Number(hour);
+}
+
+function buildTimeBehaviorContext(date: Date, timeZone: string) {
+  const weekdayKey = new Intl.DateTimeFormat("en-US", {
+    timeZone,
+    weekday: "short",
+  }).format(date);
+  const hour = getLocalHour(date, timeZone);
+  const isWeekend = weekdayKey === "Sat" || weekdayKey === "Sun";
+
+  const period =
+    hour < 6
+      ? "madrugada"
+      : hour < 12
+        ? "manha"
+        : hour < 18
+          ? "tarde"
+          : hour < 22
+            ? "noite"
+            : "noite_tardia";
+
+  const operatingMode = isWeekend
+    ? "weekend_async"
+    : hour >= 9 && hour < 18
+      ? "business_hours"
+      : hour >= 7 && hour < 9
+        ? "pre_business_hours"
+        : hour >= 18 && hour < 22
+          ? "evening_async"
+          : "late_quiet_hours";
+
+  const behaviorByMode: Record<string, string> = {
+    business_hours:
+      "A pessoa tende a estar em modo de decisao ou execucao. Seja objetivo, ajude a organizar o problema e sugira continuidade humana quando houver intencao clara, sem prometer resposta imediata.",
+    pre_business_hours:
+      "A pessoa pode estar organizando prioridades antes do dia acelerar. Use tom leve, claro e sem pressa; ajude a transformar a mensagem em proximo passo.",
+    evening_async:
+      "A pessoa pode estar cansada apos um dia longo, digitando menos, com mais erros ou com pouca paciencia. Seja mais tolerante, mais curto e menos pressionador.",
+    late_quiet_hours:
+      "A pessoa pode estar apenas deixando uma ideia, urgencia ou pensamento fora de fluxo normal. Seja breve, respeitoso, pouco invasivo e facilite retorno posterior.",
+    weekend_async:
+      "A pessoa pode estar fora do ritmo formal de trabalho. Responda com naturalidade, baixa pressao e foco em continuidade simples, sem afirmar disponibilidade humana.",
+  };
+
+  const periodBehavior: Record<string, string> = {
+    madrugada:
+      "Priorize acolhimento curto, clareza e proximo passo simples.",
+    manha:
+      "Use ritmo direto e orientado a organizacao.",
+    tarde:
+      "Use tom operacional e ajude a transformar a demanda em decisao pratica.",
+    noite:
+      "Diminua urgencia e trate a conversa como exploracao ou preparacao para continuidade.",
+    noite_tardia:
+      "Use baixa friccao: responda pouco, evite pressao e facilite retorno posterior.",
+  };
+
+  return `--- HEURISTICA COMPORTAMENTAL SILENCIOSA ---
+Use este contexto apenas como sensibilidade interna sobre comportamento humano.
+Nao mencione horario, dia, periodo, expediente, fim de semana ou timezone.
+Nao cumprimente com base no relogio.
+Nao diga frases como "como esta de noite", "por ser tarde", "nesse horario" ou equivalentes.
+Se a pessoa escrever pouco, com erro, pressa, cansaco ou baixa paciencia, releve isso e responda com mais calma, menos atrito e menos pressao.
+Sinal comportamental: ${behaviorByMode[operatingMode]}
+Nuance de ritmo: ${periodBehavior[period]}
+Regra critica: adapte ritmo, energia, tamanho da resposta e sugestao de handoff sem revelar que essa adaptacao veio do horario.
+--- END SILENT BEHAVIOR CONTEXT ---`;
+}
+
 export const POST: APIRoute = async ({ request, locals }) => {
   try {
     const apiKey =
-      import.meta.env.OPENAI_API_KEY ||
-      (locals as any)?.runtime?.env?.OPENAI_API_KEY ||
-      process.env.OPENAI_API_KEY;
+      getRuntimeEnvValue(locals, "OPENAI_API_KEY");
 
     if (!apiKey) {
       return new Response(
@@ -91,6 +178,12 @@ export const POST: APIRoute = async ({ request, locals }) => {
       location: `${city}${region ? ", " + region : ""}, ${country}`,
       rayId: request.headers.get("cf-ray") || "desconhecido",
     };
+    const agentTimeZone =
+      getRuntimeEnvValue(locals, "NEO_SDR_TIME_ZONE") || DEFAULT_AGENT_TIME_ZONE;
+    const timeBehaviorContext = buildTimeBehaviorContext(
+      new Date(),
+      agentTimeZone,
+    );
 
     const lastUserMsg = userMessages[userMessages.length - 1]?.content || "";
 
@@ -199,6 +292,7 @@ Landing URL: ${session.landing_url || "N/A"}`;
       systemPrompt.trim(),
       humanizationSkill.trim(),
       `--- ECOSYSTEM CONTEXT ---\n${JSON.stringify(ecosystemContext, null, 2)}\n--- END CONTEXT ---`,
+      timeBehaviorContext,
       sessionContextStr,
       `INSTRUÇÕES ADICIONAIS DA BOLHA (EMBED WIDGET):
 Você está atendendo o visitante diretamente no widget flutuante da Landing Page sdr.neoflowoff.agency.
@@ -211,9 +305,7 @@ O seu principal objetivo é ter uma conversa natural e genuína. Antes de pensar
       .join("\n\n");
 
     const model =
-      import.meta.env.OPENAI_MODEL ||
-      (locals as any)?.runtime?.env?.OPENAI_MODEL ||
-      process.env.OPENAI_MODEL;
+      getRuntimeEnvValue(locals, "OPENAI_MODEL");
 
     if (!model) {
       console.error(

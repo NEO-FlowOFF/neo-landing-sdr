@@ -22,6 +22,12 @@ Este documento detalha os procedimentos de instalação, comandos de desenvolvim
 * **Deployment Adapter:** Cloudflare Edge (`@astrojs/cloudflare ^14.0.0` em modo `static` híbrido via `export const prerender = false`)
 * **Gerenciador de Pacotes:** `pnpm` (`make install` / `pnpm install`)
 * **Atendimento na Borda (Widget Flutuante):** Componente `ChatBubble.astro` consumindo a rota `/api/chat` integrada na nuvem Edge via OpenAI (`OPENAI_API_KEY`), carregando os prompts de qualificação do agente **NEØ:one** em `src/lib/` (`system-prompt.md`, `humanization-skill.md`, `CONTEXT.json`).
+* **Senso Temporal Silencioso:** A rota `/api/chat` injeta uma
+  heurística comportamental interna no prompt do **NEØ:one** para
+  ajustar ritmo, tolerância a mensagens curtas/erradas, pressão
+  comercial e expectativa de handoff humano. O agente não deve informar
+  horário, dia ou período na conversa. O timezone padrão é
+  `America/Sao_Paulo` e pode ser alterado por `NEO_SDR_TIME_ZONE`.
 * **Contato Comercial Primário (CTAs):** `https://wa.me/5562994789032` (`whatsapp contact`)
 * **Experiência Fullscreen Secundária:** `https://chat.neoflowoff.agency` (`neoflowoff-chat-ui`)
 * **Design System & Paleta Proporcional:**
