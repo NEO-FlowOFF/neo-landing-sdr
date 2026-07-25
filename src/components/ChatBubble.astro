@@ -62,8 +62,17 @@ import { MessageSquare } from "@lucide/astro";
   let history: { role: string; content: string }[] = [];
   let hasBootstrapped = false;
   let isSending = false;
+  let pacingRunId = 0;
 
   const MAX_HISTORY_LENGTH = 10;
+  const MESSAGE_PACING = {
+    enabled: true,
+    minChars: 40,
+    targetChars: 220,
+    maxChars: 320,
+    minDelayMs: 650,
+    maxDelayMs: 2200,
+  };
 
   function pushHistory(item: { role: string; content: string }) {
     history.push(item);
@@ -76,6 +85,17 @@ import { MessageSquare } from "@lucide/astro";
     isSending = disabled;
     if (chatInput) chatInput.disabled = disabled;
     if (sendBtn) sendBtn.disabled = disabled;
+  }
+
+  function removeElement(el: Element | null) {
+    if (el && el.parentNode) {
+      el.parentNode.removeChild(el);
+    }
+  }
+
+  function cancelPendingAgentPacing() {
+    pacingRunId += 1;
+    messagesBox?.querySelectorAll(".typing.pacing").forEach((el) => removeElement(el));
   }
 
   async function bootstrapAgentGreeting() {
@@ -92,19 +112,15 @@ import { MessageSquare } from "@lucide/astro";
           session: sessionPayload,
         }),
       });
-      if (typingEl && typingEl.parentNode) {
-        typingEl.parentNode.removeChild(typingEl);
-      }
+      removeElement(typingEl);
       if (!res.ok) throw new Error("Status: " + res.status);
       const data = await res.json();
       const reply = data.reply || "Opa! Fique à vontade por aqui. Se travar em algo ou só quiser bater um papo sobre a operação, estou na área.";
-      appendMessage("agent", reply);
       pushHistory({ role: "assistant", content: reply });
+      renderAgentReply(reply);
       triggerHaptic("double");
     } catch (err) {
-      if (typingEl && typingEl.parentNode) {
-        typingEl.parentNode.removeChild(typingEl);
-      }
+      removeElement(typingEl);
       const fallbackMsg = "Opa! Fique à vontade por aqui. Se travar em algo ou só quiser bater um papo sobre a operação, estou na área.";
       appendMessage("agent", fallbackMsg);
       pushHistory({ role: "assistant", content: fallbackMsg });
@@ -127,6 +143,7 @@ import { MessageSquare } from "@lucide/astro";
       drawer.classList.remove("open");
       drawer.setAttribute("aria-hidden", "true");
       document.body.style.overflow = ""; // Restaura o scroll da página
+      cancelPendingAgentPacing();
     }
   }
 
@@ -165,6 +182,7 @@ import { MessageSquare } from "@lucide/astro";
     const userText = chatInput.value.trim();
     if (!userText) return;
 
+    cancelPendingAgentPacing();
     chatInput.value = "";
     appendMessage("user", userText);
     pushHistory({ role: "user", content: userText });
@@ -182,19 +200,15 @@ import { MessageSquare } from "@lucide/astro";
           session: sessionPayload,
         }),
       });
-      if (typingEl && typingEl.parentNode) {
-        typingEl.parentNode.removeChild(typingEl);
-      }
+      removeElement(typingEl);
       if (!res.ok) throw new Error("Status: " + res.status);
       const data = await res.json();
       const reply = data.reply || "⚠️ Sem conexão. Por favor, tente novamente.";
-      appendMessage("agent", reply);
       pushHistory({ role: "assistant", content: reply });
+      renderAgentReply(reply);
       triggerHaptic("double");
     } catch (err) {
-      if (typingEl && typingEl.parentNode) {
-        typingEl.parentNode.removeChild(typingEl);
-      }
+      removeElement(typingEl);
       const fallbackMsg = "⚠️ Falha na conexão. Verifique sua internet e tente novamente.";
       appendMessage("agent", fallbackMsg);
       pushHistory({ role: "assistant", content: fallbackMsg });
@@ -318,10 +332,93 @@ import { MessageSquare } from "@lucide/astro";
     messagesBox.scrollTop = messagesBox.scrollHeight;
   }
 
-  function appendTyping() {
+  function shouldKeepAtomic(text: string) {
+    const trimmed = text.trim();
+    if (!trimmed) return true;
+    if (trimmed.length <= MESSAGE_PACING.maxChars) return true;
+    if (/```|^\s*[{[]|<\/?[a-z][\s\S]*>/i.test(trimmed)) return true;
+    if (/https?:\/\/|wa\.me\//i.test(trimmed)) return true;
+    if (/^\s*(⚠️|erro|falha|status|pix|pagamento|protocolo)\b/i.test(trimmed)) return true;
+    if ((trimmed.match(/^\s*(?:[-*+]|\d+\.)\s+/gm) || []).length > 1) return true;
+    return false;
+  }
+
+  function splitBySentence(text: string) {
+    return text.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [text];
+  }
+
+  function splitAssistantReply(text: string) {
+    if (!MESSAGE_PACING.enabled || shouldKeepAtomic(text)) {
+      return [text];
+    }
+
+    const chunks: string[] = [];
+    const paragraphs = text
+      .split(/\n{2,}/)
+      .map((part) => part.trim())
+      .filter(Boolean);
+
+    for (const paragraph of paragraphs) {
+      if (paragraph.length <= MESSAGE_PACING.maxChars || /https?:\/\/|wa\.me\//i.test(paragraph)) {
+        chunks.push(paragraph);
+        continue;
+      }
+
+      const sentences = splitBySentence(paragraph);
+      let current = "";
+
+      for (const sentence of sentences) {
+        const next = `${current} ${sentence}`.trim();
+
+        if (next.length > MESSAGE_PACING.targetChars && current.length >= MESSAGE_PACING.minChars) {
+          chunks.push(current);
+          current = sentence.trim();
+          continue;
+        }
+
+        current = next;
+      }
+
+      if (current) chunks.push(current);
+    }
+
+    return chunks.length > 0 ? chunks : [text];
+  }
+
+  function getPacingDelayMs(text: string) {
+    const delay = MESSAGE_PACING.minDelayMs + text.length * 10;
+    return Math.min(delay, MESSAGE_PACING.maxDelayMs);
+  }
+
+  function waitForPacing(ms: number, runId: number) {
+    return new Promise<boolean>((resolve) => {
+      window.setTimeout(() => resolve(runId === pacingRunId), ms);
+    });
+  }
+
+  async function renderAgentReply(text: string) {
+    const runId = ++pacingRunId;
+    const chunks = splitAssistantReply(text);
+    const [firstChunk, ...remainingChunks] = chunks;
+
+    appendMessage("agent", firstChunk);
+
+    for (const chunk of remainingChunks) {
+      if (runId !== pacingRunId) return;
+
+      const typingEl = appendTyping("pacing");
+      const shouldContinue = await waitForPacing(getPacingDelayMs(chunk), runId);
+      removeElement(typingEl);
+
+      if (!shouldContinue) return;
+      appendMessage("agent", chunk);
+    }
+  }
+
+  function appendTyping(kind: "request" | "pacing" = "request") {
     if (!messagesBox) return null;
     const item = document.createElement("div");
-    item.className = "msg-item agent typing";
+    item.className = `msg-item agent typing ${kind}`;
     item.innerHTML = `
       <div class="msg-bubble">
         <span class="dot"></span><span class="dot"></span><span class="dot"></span>
