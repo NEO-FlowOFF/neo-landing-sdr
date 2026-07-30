@@ -334,6 +334,17 @@ em {
     padding: 80px 24px;
   }
 
+  .section-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .section-head.text-center {
+    align-items: center;
+    text-align: center;
+  }
+
   .chat-bubble span {
     display: none;
   }

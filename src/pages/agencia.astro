@@ -210,7 +210,7 @@ const services = [
     line-height: 1.5;
     color: var(--muted);
     margin-bottom: 35px;
-    max-w: 520px;
+    max-width: 520px;
   }
 
   /* FOUNDER CARD */
@@ -400,7 +400,7 @@ const services = [
     font-size: 18px;
     color: var(--muted);
     margin-top: 16px;
-    max-w: 600px;
+    max-width: 600px;
     margin-left: auto;
     margin-right: auto;
   }
@@ -515,16 +515,27 @@ const services = [
       padding: 100px 24px 60px;
       gap: 40px;
     }
+    .founder-card {
+      padding: 30px 20px;
+    }
     .principles-grid {
       grid-template-columns: 1fr;
+      gap: 20px;
     }
     .services-grid {
       grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
     }
   }
   @media (max-width: 600px) {
     .services-grid {
       grid-template-columns: 1fr;
+    }
+    .founder-card {
+      padding: 24px 16px;
+    }
+    .founder-name {
+      font-size: 26px;
     }
     .closing-cta {
       padding: 80px 24px;
