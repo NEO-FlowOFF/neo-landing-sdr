@@ -460,4 +460,24 @@ h1 span, h2 em {
   border-color: #ffffff;
   color: var(--acid);
 }
+
+/* Responsive Overrides for Agency Section */
+@media (max-width: 900px) {
+  .agency-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .founder-card {
+    margin-top: 30px;
+    padding: 30px 20px;
+  }
+}
+@media (max-width: 560px) {
+  .founder-card {
+    padding: 24px 16px;
+  }
+  .founder-name {
+    font-size: 26px;
+  }
+}
 </style>
