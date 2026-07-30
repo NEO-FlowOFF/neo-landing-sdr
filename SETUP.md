@@ -92,8 +92,11 @@ O Cloudflare Pages identifica a estrutura `dist/client/_worker.js/` como um **Ad
 
 ## ◈ Componentes Estruturais e Canônicos Chave
 
-* **`src/pages/index.astro`**: Página canônica de tração comercial, calculadora de ROAS e diagnóstico operacional em tempo real.
+* **`src/pages/index.astro`**: Página canônica de tração comercial, calculadora de ROAS, diagnóstico em tempo real e seção compacta "A AGÊNCIA" com link para a rota dedicada.
 * **`src/pages/oferta.astro`**: Página canônica da OFERTA (`/oferta`), estruturada em formato de gráfico de Gantt com o cronograma de implantação em 14 dias (`GanttDeployment.astro`), Concierge Executiva e checklist interativo.
+* **`src/pages/agencia.astro`**: Página canônica "A Agência" (`/agencia`) que centraliza a tese operacional, princípios, o founder card e a vitrine do catálogo de 14 serviços da agência.
+* **`public/Neo_Mello.vcf`**: Cartão de contato executivo em formato VCF para download integrado.
+* **`public/Neo_Mello.webp`**: Avatar profissional do founder, sincronizado localmente a partir de projetos sibling da agência.
 * **`src/pages/privacidade.astro` / `termos.astro` / `tratamento-dados.astro`**: Rotas canônicas de governança jurídica e conformidade LGPD.
 * **`src/components/ChatBubble.astro`**: Widget flutuante com acabamento Glassmorphic (`backdrop-filter: blur(20px)`) processando mensagens no local via `/api/chat`.
 * **`src/components/infrastructure/InfrastructureMap.astro` & `InfrastructureNode.astro`**: Diagrama dinâmico vetorial de arquitetura contendo o nó central **`NEØ:one`**, fluxo vertical em 10 estágios (com `proof of intention (POI)` ➔ `CAPTURA DE CONTATO` ➔ `QUALIFICAÇÃO` conectado em curva e horizontal) e pontos de luz superiores (`.node-entry-pin.status-dot`).

@@ -1,9 +1,10 @@
 {
   "agency": {
     "name": "neoflowoff.agency",
-    "version": "2.0.0",
-    "positioning": "Infraestrutura comercial com IA, automação, dados e agentes inteligentes para empresas que precisam vender, atender e operar com mais clareza.",
-    "identity": "A neoflowoff.agency desenha ecossistemas comerciais conectados. Organizamos atendimento, qualificamos oportunidades, estruturamos sinais de intenção, conectamos CRM, automações, dashboards e agentes de IA para reduzir trabalho manual e aumentar controle sobre a operação."
+    "version": "2.1.0",
+    "about_page": "/agencia",
+    "positioning": "Infraestrutura comercial com IA, automação, dados e agentes inteligentes para empresas que precisam vender, atender e operar com mais clareza. Detalhes sobre a agência e o founder Neo Mello estão disponíveis no link /agencia.",
+    "identity": "A neoflowoff.agency desenha ecossistemas comerciais conectados. Organizamos atendimento, qualificamos oportunidades, estruturamos sinais de intenção, conectamos CRM, automações, dashboards e agentes de IA. Detalhes completos sobre nossa tese, os 4 princípios operacionais e os 14 serviços da agência estão na página dedicada em /agencia."
   },
   "agent": {
     "id": "neoone_site",
@@ -272,5 +273,88 @@
       "render_as_clickable_markdown_link": true,
       "never_display_raw_phone_number": true
     }
-  }
+  },
+  "routes": {
+    "home": "/",
+    "oferta": "/oferta",
+    "agencia": "/agencia"
+  },
+  "principles": [
+    "Arquitetura antes da ferramenta: Primeiro desenhamos o fluxo comercial autoritativo, depois escolhemos e integramos o software.",
+    "Integração antes do retrabalho: Conectamos agentes, CRM, APIs e mídia em um mesmo sistema contínuo.",
+    "Dados antes do achismo: Rastreamento preciso de ponta a ponta (Meta CAPI e eventos).",
+    "Automação com controle humano: Foco no fechamento e na tomada de decisão."
+  ],
+  "portfolio_services": [
+    {
+      "code": "NEØ-SDR-01",
+      "name": "Agent SDR Comercial",
+      "desc": "Agente comercial de IA para WhatsApp e canais digitais, preparado para atender, qualificar intenção (POI) e encaminhar leads."
+    },
+    {
+      "code": "NEØ-SIGNAL-01",
+      "name": "NEØ Signal Layer",
+      "desc": "Rastreamento preciso de intenção comercial, integrando Pixel, CAPI, UTMs e webhooks."
+    },
+    {
+      "code": "NEØ-GROWTH-01",
+      "name": "Growth Operating System",
+      "desc": "Implantação de um ecossistema comercial integrado (aquisição, webapp, CRM, automação, agente IA, dashboards)."
+    },
+    {
+      "code": "NEØ-AI-01",
+      "name": "Agentes IA Sob Medida",
+      "desc": "Criação de agentes de inteligência artificial personalizados para vendas, suporte, triagem ou automações internas."
+    },
+    {
+      "code": "NEØ-CRM-01",
+      "name": "CRM de Sinais e Oportunidades",
+      "desc": "Centralização de leads, interações e sinais de intenção em uma única camada de pipeline comercial."
+    },
+    {
+      "code": "NEØ-WPP-01",
+      "name": "WhatsApp Business API",
+      "desc": "Integração profissional do WhatsApp API oficial com CRM, agentes de IA e fluxos internos."
+    },
+    {
+      "code": "NEØ-META-01",
+      "name": "Infraestrutura Meta Developers",
+      "desc": "Configuração técnica de aplicativos Meta, pixels, CAPI e permissões oficiais."
+    },
+    {
+      "code": "NEØ-WEB-01",
+      "name": "WebApp Comercial",
+      "desc": "Criação de páginas de conversão e webapps conectados a CRM, webhooks ou agentes de IA."
+    },
+    {
+      "code": "NEØ-SITE-01",
+      "name": "Site com Ecossistema",
+      "desc": "Sites corporativos interconectados com CRM, automações e dashboards de dados."
+    },
+    {
+      "code": "NEØ-DASH-01",
+      "name": "Dashboard de Operação e Dados",
+      "desc": "Painéis executivos para acompanhamento comercial e de mídia (leads, vendas, canais, performance)."
+    },
+    {
+      "code": "FLW-AUTO-01",
+      "name": "Automação Comercial e Fluxos Internos",
+      "desc": "Mapeamento e automação de rotinas comerciais, follow-up, handoffs e tarefas repetitivas."
+    },
+    {
+      "code": "FLW-GADS-01",
+      "name": "Operação Google Ads",
+      "desc": "Implementação e gestão de tráfego pago no Google Ads integrado a UTMs e CRM."
+    },
+    {
+      "code": "FLW-MADS-01",
+      "name": "Operação Meta Ads",
+      "desc": "Planejamento e otimização de campanhas no Instagram/Facebook Ads integradas ao SDR e CAPI."
+    },
+    {
+      "code": "NEØ-ONE-01",
+      "name": "NEØ:one Demo",
+      "desc": "Demonstração e simulação em tempo real do agente comercial de IA em funcionamento."
+    }
+  ]
 }

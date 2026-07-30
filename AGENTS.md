@@ -55,6 +55,15 @@ Atue como um Engenheiro Sênior de Operação: preciso, conservador com alteraç
 8. **Calculadora de Tempo e Custo Perdido (`TimeWastedCalculator.astro`):**
    * **Governança do Tema Claro (`light`):** Ao utilizar o prop `light`, o container perde fundo/bordas (`calc-embedded`) e ativa contraste escuro (`#1b1e00`) para labels e textos auxiliares sobre o fundo creme, destacando termos chave com laranja `#FF7A05`.
    * **Otimização Tátil Mobile:** Inputs e selects devem usar obrigatoriamente `font-size: 16px` para mitigar o zoom automático nativo no iOS Safari. Os botões do seletor (pills) devem manter altura tátil mínima de `44px` e resetar o highlight azul nativo (`-webkit-tap-highlight-color: transparent`).
+9. **A AGÊNCIA (/agencia) & Ativos:**
+   * A página `/agencia` (`src/pages/agencia.astro`) centraliza a tese institucional, os 4 princípios operacionais, o catálogo de 14 serviços e o bloco do founder.
+   * O founder card utiliza fallback HTML/CSS dinâmico (`NM`) caso a imagem `/Neo_Mello.webp` não esteja presente no diretório `public/` local do host. O download do contato é feito através de `/Neo_Mello.vcf`.
+10. **Tipografia Resiliente (Google Fonts CDN):**
+    * O carregamento das fontes `Geist` e `Space Grotesk` é realizado por meio de CDN oficial do Google Fonts no cabeçalho do `Layout.astro`.
+    * Não declare regras `@font-face` locais apontando para arquivos `/fonts/` sem garantir a presença de arquivos binários válidos (para evitar erros de decodificação OTS invalid sfntVersion).
+11. **Segurança e Variáveis de Ambiente (Locals):**
+    * No Astro v6+, acessar a propriedade `Astro.locals.runtime.env` em desenvolvimento local dispara exceções fatais geradas por getters de depreciação.
+    * Qualquer resolução de variáveis de ambiente no lado do servidor (como em `/api/chat`) deve passar pela função segura `getRuntimeEnvValue` estruturada com blocos `try...catch` individuais para cada tentativa de leitura (`cloudflare.env`, `runtime.env`, `import.meta.env`, `process.env`).
 
 ────────────────────────────────────────
 

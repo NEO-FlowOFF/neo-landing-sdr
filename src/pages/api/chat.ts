@@ -8,12 +8,27 @@ export const prerender = false;
 const DEFAULT_AGENT_TIME_ZONE = "America/Sao_Paulo";
 
 function getRuntimeEnvValue(locals: unknown, key: string) {
-  return (
-    (locals as any)?.runtime?.env?.[key] ||
-    (locals as any)?.cloudflare?.env?.[key] ||
-    (import.meta.env as Record<string, string | undefined>)[key] ||
-    process.env[key]
-  );
+  try {
+    const val = (locals as any)?.cloudflare?.env?.[key];
+    if (val !== undefined && val !== null) return val;
+  } catch (e) {}
+
+  try {
+    const val = (locals as any)?.runtime?.env?.[key];
+    if (val !== undefined && val !== null) return val;
+  } catch (e) {}
+
+  try {
+    const val = (import.meta.env as Record<string, string | undefined>)[key];
+    if (val !== undefined && val !== null) return val;
+  } catch (e) {}
+
+  try {
+    const val = process.env[key];
+    if (val !== undefined && val !== null) return val;
+  } catch (e) {}
+
+  return undefined;
 }
 
 function getLocalHour(date: Date, timeZone: string) {
