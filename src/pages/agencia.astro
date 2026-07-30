@@ -25,39 +25,6 @@ const principles = [
     desc: 'Criamos fluxos autônomos que liberam as pessoas do trabalho operacional repetitivo, permitindo foco no fechamento e na tomada de decisão.'
   }
 ];
-
-const services = [
-  {
-    code: 'NEØ-SDR-01',
-    name: 'Agent SDR Comercial',
-    desc: 'Agente comercial de IA para WhatsApp e canais digitais, preparado para atender, qualificar intenção, registrar sinais de compra e encaminhar oportunidades reais para a equipe comercial.'
-  },
-  {
-    code: 'NEØ-SIGNAL-01',
-    name: 'NEØ Signal Layer',
-    desc: 'Camada de sinal comercial para empresas que precisam rastrear intenção com mais precisão. Integra Pixel, CAPI, eventos, UTMs, webhooks, origem do lead e deduplicação.'
-  },
-  {
-    code: 'NEØ-GROWTH-01',
-    name: 'Growth Operating System',
-    desc: 'Implantação de um ecossistema comercial conectado: aquisição, webapp, CRM, automações, agente IA, dashboard e fluxo de handoff para vendas.'
-  },
-  {
-    code: 'NEØ-AI-01',
-    name: 'Agentes IA Sob Medida',
-    desc: 'Criação de agentes inteligentes personalizados para vendas, atendimento, suporte, triagem, operação interna e automação de processos.'
-  },
-  {
-    code: 'NEØ-SITE-01',
-    name: 'Site com Ecossistema',
-    desc: 'Construção de site conectado a CRM, automações, inteligência artificial, eventos, dashboards e canais comerciais.'
-  },
-  {
-    code: 'NEØ-DASH-01',
-    name: 'Dashboard de Operação e Dados',
-    desc: 'Painel executivo para acompanhar atendimento, leads, vendas, campanhas, canais, performance e indicadores operacionais.'
-  }
-];
 ---
 
 <Layout 
@@ -125,34 +92,6 @@ const services = [
               <h3>{pr.title}</h3>
               <p>{pr.desc}</p>
             </article>
-          ))}
-        </div>
-      </section>
-
-      <!-- SERVIÇOS & SOLUÇÕES -->
-      <section class="section services-section">
-        <div class="section-head text-center">
-          <span class="kicker">VITRINE DE SERVIÇOS</span>
-          <h2>Implementações<br /><em>à la carte.</em></h2>
-          <p class="section-subtitle">
-            Camadas técnicas projetadas para conectar, corrigir ou ampliar sua operação de forma contínua.
-          </p>
-        </div>
-
-        <div class="services-grid">
-          {services.map((srv) => (
-            <div class="service-card reveal">
-              <div class="service-header">
-                <span class="service-code">{srv.code}</span>
-                <h3>{srv.name}</h3>
-              </div>
-              <p>{srv.desc}</p>
-              <div class="service-footer">
-                <a href={whatsappContactUrl} target="_blank" rel="noopener noreferrer" class="service-link">
-                  Mapear escopo ↗
-                </a>
-              </div>
-            </div>
           ))}
         </div>
       </section>
