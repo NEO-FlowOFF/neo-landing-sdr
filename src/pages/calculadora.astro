@@ -5,25 +5,60 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ChatBubble from '../components/ChatBubble.astro';
 import TimeWastedCalculator from '../components/TimeWastedCalculator.astro';
+
+const seoTitle = "Calculadora de Custo e Tempo Perdido no WhatsApp | neoflowoff.agency";
+const seoDescription = "Ferramenta gratuita: calcule em 30 segundos quanto dinheiro sua empresa perde em atendimento manual no WhatsApp. Diagnóstico comercial com IA por neoflowoff.agency.";
 ---
 <Layout
-  title="Calculadora de Tempo Perdido no WhatsApp · neoflowoff.agency"
-  description="Calcule em 30 segundos quanto tempo e dinheiro sua equipe perde respondendo mensagens manualmente no WhatsApp. Diagnóstico gratuito pela neoflowoff.agency."
+  title={seoTitle}
+  description={seoDescription}
 >
   <div class="page-shell">
     <Header />
     <main>
-      <div class="calc-page-hero">
-        <p class="calc-page-badge">◈ DIAGNÓSTICO GRATUITO</p>
-        <h1>Calculadora de<br /><em>Tempo Perdido</em></h1>
-        <p class="calc-page-sub">Descubra em menos de 30 segundos o impacto real do atendimento manual no WhatsApp no seu negócio.</p>
+      <header class="calc-page-hero">
+        <p class="calc-page-badge">◈ FERRAMENTA DE DIAGNÓSTICO COMERCIAL</p>
+        <h1>Calculadora de <em>Custo & Tempo Perdido</em> no WhatsApp</h1>
+        <p class="calc-page-sub">
+          Descubra em menos de 30 segundos quanto o atendimento manual, atrasos de resposta e a falta de qualificação comercial com IA estão custando para a sua empresa.
+        </p>
         <div class="calc-page-badges">
-          <span>✓ Cálculo instantâneo</span>
-          <span>✓ Sem armazenar dados</span>
-          <span>✓ Resultado imediato</span>
+          <span>✓ Diagnóstico gratuito em tempo real</span>
+          <span>✓ Sem necessidade de cadastro prévio</span>
+          <span>✓ Métricas baseadas em custos operacionais reais</span>
         </div>
-      </div>
+      </header>
+
       <TimeWastedCalculator />
+
+      <section class="calc-seo-explainer">
+        <div class="explainer-content">
+          <span class="kicker">01 / POR QUE MEDIR ESTES DADOS?</span>
+          <h2>Atendimento manual no WhatsApp é um <em>vazamento invisível de receita</em>.</h2>
+          <div class="explainer-grid">
+            <article class="explainer-card">
+              <h3>Demora no Primeiro Contato</h3>
+              <p>Leads que aguardam mais de 5 minutos para receber o primeiro contato têm 80% menos chances de conversão. Enquanto seu time digita respostas repetitivas, o prospect esfria.</p>
+            </article>
+            <article class="explainer-card">
+              <h3>Custo Operacional Escondido</h3>
+              <p>Horas pagas para vendedores responderem dúvidas básicas de preço ou horário são horas tiradas de fechamentos e reuniões com leads realmente qualificados.</p>
+            </article>
+            <article class="explainer-card">
+              <h3>Falta de Qualificação e Handoff</h3>
+              <p>Sem triagem automática (SDR IA), os vendedores gastam tempo com curiosos em vez de focar nos contatos com alta intenção de compra.</p>
+            </article>
+          </div>
+          
+          <div class="explainer-cta">
+            <h3>Pronto para estancar a perda de receita na sua operação?</h3>
+            <p>Implemente a infraestrutura comercial NEØ:one com Agente SDR IA plug & play acoplado diretamente aos seus canais de aquisição.</p>
+            <a href="https://wa.me/5562994789032" target="_blank" rel="noopener noreferrer" class="button">
+              Falar com Arquiteto no WhatsApp ↗
+            </a>
+          </div>
+        </div>
+      </section>
     </main>
     <Footer />
   </div>
@@ -36,8 +71,8 @@ import TimeWastedCalculator from '../components/TimeWastedCalculator.astro';
 
 <style is:global>
 .calc-page-hero {
-  padding: 160px 7vw 0;
-  background: #000;
+  padding: 160px 7vw 40px;
+  background: #000000;
   text-align: center;
 }
 .calc-page-badge {
@@ -49,39 +84,117 @@ import TimeWastedCalculator from '../components/TimeWastedCalculator.astro';
 }
 .calc-page-hero h1 {
   font-family: Space Grotesk, sans-serif;
-  font-size: clamp(44px, 6vw, 88px);
+  font-size: clamp(38px, 5.5vw, 76px);
   font-weight: 500;
   letter-spacing: -.055em;
-  line-height: .95;
+  line-height: .98;
   color: #DEDDD3;
-  margin: 0 0 24px;
+  margin: 0 auto 24px;
+  max-width: 900px;
 }
 .calc-page-hero h1 em {
   color: #EDFF00;
   font-style: normal;
 }
 .calc-page-sub {
-  color: #6a6f67;
+  color: #a4a9a0;
   font-size: 18px;
-  max-width: 560px;
-  margin: 0 auto 28px;
+  max-width: 680px;
+  margin: 0 auto 32px;
   line-height: 1.6;
 }
 .calc-page-badges {
   display: flex;
   justify-content: center;
-  gap: 16px;
+  gap: 20px;
   flex-wrap: wrap;
   margin-bottom: 20px;
 }
 .calc-page-badges span {
   font-size: 12px;
-  color: #4a4f47;
-  letter-spacing: .06em;
+  color: #8f9488;
+  letter-spacing: .05em;
+  font-family: ui-monospace, monospace;
 }
-@media (max-width: 560px) {
+
+/* Seção SEO & Contexto */
+.calc-seo-explainer {
+  padding: 100px 7vw;
+  background: #080908;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.explainer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.explainer-content h2 {
+  font-family: Space Grotesk, sans-serif;
+  font-size: clamp(32px, 4vw, 52px);
+  color: #DEDDD3;
+  margin: 20px 0 50px;
+  line-height: 1.05;
+  font-weight: 500;
+}
+.explainer-content h2 em {
+  color: #EDFF00;
+  font-style: normal;
+}
+.explainer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 32px;
+  margin-bottom: 70px;
+}
+.explainer-card {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 32px;
+  border-radius: 12px;
+}
+.explainer-card h3 {
+  font-family: Space Grotesk, sans-serif;
+  font-size: 20px;
+  color: #DEDDD3;
+  margin: 0 0 14px;
+}
+.explainer-card p {
+  color: #8f9488;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+}
+.explainer-cta {
+  background: linear-gradient(135deg, rgba(237, 255, 0, 0.04) 0%, rgba(255, 122, 5, 0.04) 100%);
+  border: 1px solid rgba(237, 255, 0, 0.2);
+  padding: 48px 40px;
+  border-radius: 16px;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.explainer-cta h3 {
+  font-family: Space Grotesk, sans-serif;
+  font-size: 26px;
+  color: #DEDDD3;
+  margin: 0 0 12px;
+}
+.explainer-cta p {
+  color: #a4a9a0;
+  font-size: 16px;
+  margin: 0 0 28px;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
   .calc-page-hero {
-    padding: 120px 24px 0;
+    padding: 120px 24px 30px;
+  }
+  .calc-seo-explainer {
+    padding: 60px 24px;
+  }
+  .explainer-cta {
+    padding: 32px 20px;
   }
 }
 </style>
+

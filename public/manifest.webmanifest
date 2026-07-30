@@ -1,7 +1,7 @@
 {
-  "name": "Neo Protocol Node — NEØ:one SDR",
-  "short_name": "Neo Protocol Node",
-  "description": "Sovereign Neo Protocol Node for Agent SDR IA orchestration, lead capture, and commercial infrastructure by neoflowoff.agency",
+  "name": "neoflowoff — SDR IA",
+  "short_name": "neoflowoff",
+  "description": "neoflowoff agency for Agent SDR IA orchestration, lead capture, and commercial infrastructure",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#000000",
