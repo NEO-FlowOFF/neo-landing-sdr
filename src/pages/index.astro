@@ -24,6 +24,53 @@ const benefits = [
     {/* <InfrastructureMap /> */}
     <section class="section proof"><span class="kicker">07 / PROVA OPERACIONAL</span><div class="proof-grid"><h2>O atendimento na página não é apenas conceito.<br /><em>É a própria arquitetura em ação.</em></h2><div><p>O mesmo sistema utilizado para receber esta conversa faz parte da infraestrutura aplicada pela neoflowoff.agency em páginas, agentes, dados e fluxos comerciais. Status atual da arquitetura:</p><div class="proof-tags">{['Landing: operacional','Agente: operacional','Captura: a validar','Persistência: a validar','Handoff: a validar','Meta CAPI: a validar'].map(x=><span>{x}</span>)}</div></div></div></section>
 
+    <section class="section agency-preview depth-acid-noise" id="agencia">
+      <span class="kicker">08 / A AGÊNCIA</span>
+      <div class="agency-grid">
+        <div class="agency-intro reveal">
+          <h2>Não entregamos ferramentas soltas.<br /><em>Construímos a operação entre elas.</em></h2>
+          <p>
+            Somos uma agência de infraestrutura comercial. Unimos estratégia, software, dados e automação para transformar ferramentas dispersas em uma operação que responde, registra, encaminha e aprende.
+          </p>
+          <div class="scene">
+            <p>
+              Construímos agentes de IA, páginas, CRM, integrações e dashboards como partes de um mesmo sistema. Porque conversa sem integração vira fila. Tráfego sem dados vira aposta.
+            </p>
+          </div>
+          <div class="actions" style="margin-top: 30px;">
+            <a href="/agencia" class="button">
+              Conhecer a Agência <span>↗</span>
+            </a>
+          </div>
+        </div>
+        
+        <div class="founder-card reveal">
+          <div class="founder-avatar-wrapper">
+            <div class="founder-avatar">
+              <img src="/Neo_Mello.webp" alt="Neo Mello — Founder & Lead Architect" class="founder-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="avatar-fallback" style="display: none; width: 100%; height: 100%; background: var(--panel); align-items: center; justify-content: center; font-family: Space Grotesk, sans-serif; font-size: 28px; font-weight: 700; color: var(--acid);">NM</div>
+              <div class="founder-status-shell">
+                <div class="founder-status-dot"></div>
+              </div>
+            </div>
+          </div>
+          <div class="founder-info">
+            <span class="founder-kicker">FOUNDER & LEAD ARCHITECT</span>
+            <h3 class="founder-name">Neø Mello</h3>
+            <blockquote class="founder-quote">
+              "Tecnologia só vale quando simplifica a operação de quem vende, atende e decide."
+            </blockquote>
+            <p class="founder-description">
+              Arquiteto de sistemas para operações comerciais com IA.
+            </p>
+            <a href="/Neo_Mello.vcf" download="Neo_Mello.vcf" class="vcf-download-btn" aria-label="Salvar o contato de Neø Mello na agenda">
+              Salvar Contato
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <FAQ />
   </main><Footer /></div>
   <ChatBubble />
@@ -273,7 +320,7 @@ h1 span, h2 em {
   .section {
     padding: 80px 24px;
   }
-  .problem-grid, .proof-grid {
+  .problem-grid, .proof-grid, .agency-grid {
     grid-template-columns: 1fr;
   }
   .section-head {
@@ -282,12 +329,15 @@ h1 span, h2 em {
   .benefit-grid {
     grid-template-columns: 1fr;
   }
+  .founder-card {
+    margin-top: 20px;
+  }
 }
 @media (max-width: 560px) {
   .section h2 {
     font-size: 39px;
   }
-  .problem-grid {
+  .problem-grid, .agency-grid {
     gap: 5px;
   }
   .final-cta {
@@ -296,5 +346,118 @@ h1 span, h2 em {
   .proof-grid {
     gap: 12px;
   }
+}
+
+/* --- SEÇÃO DA AGÊNCIA --- */
+.agency-grid {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 8vw;
+  align-items: center;
+}
+.founder-card {
+  background: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.founder-card:hover {
+  border-color: rgba(237, 255, 0, 0.3);
+  box-shadow: 0 20px 40px rgba(237, 255, 0, 0.03);
+}
+.founder-avatar-wrapper {
+  position: relative;
+  margin-bottom: 24px;
+}
+.founder-avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.founder-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.founder-status-shell {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: #000000;
+  border-radius: 50%;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.founder-status-dot {
+  width: 12px;
+  height: 12px;
+  background: var(--acid);
+  border-radius: 50%;
+  box-shadow: 0 0 10px var(--acid);
+}
+.founder-kicker {
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 10px;
+  color: var(--orange);
+  letter-spacing: 0.2em;
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: block;
+}
+.founder-name {
+  font: 500 32px Space Grotesk, sans-serif;
+  color: #ffffff;
+  margin: 0 0 16px;
+  letter-spacing: -0.02em;
+}
+.founder-quote {
+  font-size: 15px;
+  color: #b7bcb4;
+  font-style: italic;
+  margin: 0 0 16px;
+  line-height: 1.5;
+  border-left: none;
+  padding-left: 0;
+}
+.founder-description {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+.vcf-download-btn {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 12px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+.vcf-download-btn:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: #ffffff;
+  color: var(--acid);
 }
 </style>

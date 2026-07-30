@@ -188,6 +188,11 @@ deploy: verify ## Roda o pipeline de verificação e faz o deploy no Cloudflare 
 	@printf "$(CYAN)◆ Iniciando deploy no Cloudflare Pages...$(RESET)\n"
 	pnpm dlx wrangler pages deploy dist/client --project-name neo-landing-sdr
 
-
-
-
+# ========================================
+#   TEMPORARY COPY-ASSETS
+# ========================================
+copy-assets:
+	@printf "$(CYAN)◆ Copiando ativos da agência do projeto sibling...$(RESET)\n"
+	cp /Users/nettomello/neomello/NEO-FlowOFF/neo-flw-landing/src/assets/images/nodeneo.webp src/assets/images/nodeneo.webp
+	cp /Users/nettomello/neomello/NEO-FlowOFF/neo-flw-landing/public/Neo_Mello.vcf public/Neo_Mello.vcf
+	@printf "$(GREEN)✓ Ativos copiados com sucesso.$(RESET)\n"
