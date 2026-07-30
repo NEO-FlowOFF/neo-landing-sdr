@@ -2,12 +2,9 @@
 const CACHE_NAME = 'neo-protocol-node-v1';
 const ASSETS_TO_CACHE = [
   '/',
-  '/manifest.json',
   '/manifest.webmanifest',
   '/favicon.svg',
-  '/favicon.ico',
-  '/fonts/geist-variable.woff2',
-  '/fonts/space-grotesk-variable.woff2'
+  '/favicon.ico'
 ];
 
 self.addEventListener('install', (event) => {
