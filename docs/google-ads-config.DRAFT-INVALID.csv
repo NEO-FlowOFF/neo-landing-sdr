@@ -1,0 +1,98 @@
+Campaign,Campaign Type,Campaign Status,Budget,Budget Type,Bid Strategy,Network,Start Date,End Date,Ad Schedule,Ad Rotation,Languages,Locations,Campaign Description
+NEO SDR IA | Captação Direta,Search,Active,150,Daily,Target CPA,Search Network Only,08/05/2026,,All day,Optimize for best performing ads,Portuguese (Brazil),"Brazil | Goiânia, São Paulo, Brasília, Rio de Janeiro, Curitiba, Belo Horizonte",Campanha principal de busca para operação SDR IA Plug & Play
+NEO SDR IA | RLSA Remarketing,Search,Active,60,Daily,Target ROAS,Search Network Only,08/05/2026,,All day,Optimize for best performing ads,Portuguese (Brazil),"Brazil | Goiânia, São Paulo, Brasília, Rio de Janeiro",Remarketing para visitantes da landing page sem conversão
+NEO SDR IA | Performance Max,Performance Max,Active,200,Daily,Maximize Conversions,All Google Networks,08/05/2026,,,Portuguese (Brazil),Brazil,Performance Max para alcance máximo com asset groups SDR
+
+Campaign,Ad Group,Ad Group Status,Default Max CPC,Ad Group Description
+NEO SDR IA | Captação Direta,SDR IA Plug Play,Active,8.50,Intenção de compra direta - SDR IA como serviço
+NEO SDR IA | Captação Direta,Agente SDR Automatizado,Active,7.80,Buscas por automação de SDR e agentes de IA
+NEO SDR IA | Captação Direta,Prospecção Automática IA,Active,7.20,Buscas por prospecção automatizada e leads automáticos
+NEO SDR IA | Captação Direta,Atendimento 24h WhatsApp IA,Active,6.90,Buscas por atendimento automatizado no WhatsApp
+NEO SDR IA | Captação Direta,CRM IA Qualificação Leads,Active,6.50,Buscas por qualificação de leads com IA
+NEO SDR IA | Captação Direta,Concorrência Direta,Active,9.00,Termos relacionados a soluções concorrentes de SDR IA
+NEO SDR IA | RLSA Remarketing,Visitantes Landing Page,Active,12.00,Usuários que visitaram sdr.neoflowoff.agency
+NEO SDR IA | RLSA Remarketing,Abandonou Calculadora,Active,14.00,Usuários que interagiram com a calculadora e saíram
+NEO SDR IA | RLSA Remarketing,Engajou Chat NEO:one,Active,16.00,Usuários que abriram o ChatBubble sem converter
+
+Campaign,Ad Group,Keyword,Match Type,Status,Max CPC
+NEO SDR IA | Captação Direta,SDR IA Plug Play,agente sdr ia,Broad Match Modified,Active,8.50
+NEO SDR IA | Captação Direta,SDR IA Plug Play,sdr ia plug and play,Exact Match,Active,10.00
+NEO SDR IA | Captação Direta,SDR IA Plug Play,operação sdr ia,Phrase Match,Active,8.00
+NEO SDR IA | Captação Direta,SDR IA Plug Play,sdr como serviço ia,Phrase Match,Active,8.50
+NEO SDR IA | Captação Direta,SDR IA Plug Play,automação de sdr com inteligência artificial,Broad Match Modified,Active,7.50
+NEO SDR IA | Captação Direta,SDR IA Plug Play,sdr ia para startups,Broad Match Modified,Active,7.00
+NEO SDR IA | Captação Direta,SDR IA Plug Play,agente de vendas ia 24 horas,Phrase Match,Active,7.80
+NEO SDR IA | Captação Direta,Agente SDR Automatizado,agente de prospecção automatizado,Broad Match Modified,Active,7.80
+NEO SDR IA | Captação Direta,Agente SDR Automatizado,chatbot sdr vendas,Phrase Match,Active,7.20
+NEO SDR IA | Captação Direta,Agente SDR Automatizado,robô sdr ia,Broad Match Modified,Active,6.80
+NEO SDR IA | Captação Direta,Agente SDR Automatizado,ia para qualificação de leads,Broad Match Modified,Active,7.50
+NEO SDR IA | Captação Direta,Agente SDR Automatizado,inteligência artificial para prospecção,Phrase Match,Active,7.80
+NEO SDR IA | Captação Direta,Agente SDR Automatizado,automação comercial ia,Broad Match Modified,Active,6.50
+NEO SDR IA | Captação Direta,Prospecção Automática IA,prospecção automatizada ia,Broad Match Modified,Active,7.20
+NEO SDR IA | Captação Direta,Prospecção Automática IA,gerar leads automático,Phrase Match,Active,6.80
+NEO SDR IA | Captação Direta,Prospecção Automática IA,captação de leads ia,Broad Match Modified,Active,7.00
+NEO SDR IA | Captação Direta,Prospecção Automática IA,pipeline de vendas automatizado ia,Phrase Match,Active,7.50
+NEO SDR IA | Captação Direta,Prospecção Automática IA,funil de vendas ia,Broad Match Modified,Active,6.50
+NEO SDR IA | Captação Direta,Prospecção Automática IA,outbound ia automatizado,Phrase Match,Active,7.80
+NEO SDR IA | Captação Direta,Atendimento 24h WhatsApp IA,atendimento whatsapp ia 24 horas,Exact Match,Active,9.00
+NEO SDR IA | Captação Direta,Atendimento 24h WhatsApp IA,bot whatsapp qualificação leads,Phrase Match,Active,7.50
+NEO SDR IA | Captação Direta,Atendimento 24h WhatsApp IA,whatsapp automatizado ia vendas,Broad Match Modified,Active,7.00
+NEO SDR IA | Captação Direta,Atendimento 24h WhatsApp IA,resposta automática whatsapp leads,Phrase Match,Active,6.80
+NEO SDR IA | Captação Direta,Atendimento 24h WhatsApp IA,ia no whatsapp para empresas,Broad Match Modified,Active,7.20
+NEO SDR IA | Captação Direta,CRM IA Qualificação Leads,qualificação de leads ia crm,Broad Match Modified,Active,6.50
+NEO SDR IA | Captação Direta,CRM IA Qualificação Leads,ia qualificar leads automaticamente,Phrase Match,Active,7.00
+NEO SDR IA | Captação Direta,CRM IA Qualificação Leads,score de lead ia,Broad Match Modified,Active,6.80
+NEO SDR IA | Captação Direta,CRM IA Qualificação Leads,crm inteligente ia,Phrase Match,Active,6.50
+NEO SDR IA | Captação Direta,CRM IA Qualificação Leads,automação crm ia vendas b2b,Broad Match Modified,Active,7.00
+NEO SDR IA | Captação Direta,Concorrência Direta,drift ia alternativa,Broad Match Modified,Active,9.00
+NEO SDR IA | Captação Direta,Concorrência Direta,hubspot ia sdr automação,Broad Match Modified,Active,8.50
+NEO SDR IA | Captação Direta,Concorrência Direta,salesloft ia alternativa,Broad Match Modified,Active,8.50
+NEO SDR IA | Captação Direta,Concorrência Direta,sdr ia brasil barato,Phrase Match,Active,7.50
+NEO SDR IA | Captação Direta,Concorrência Direta,melhor agente ia para vendas,Phrase Match,Active,8.00
+
+Campaign,Ad Group,Negative Keyword,Match Type,Status
+NEO SDR IA | Captação Direta,SDR IA Plug Play,grátis,Broad Match,Active
+NEO SDR IA | Captação Direta,SDR IA Plug Play,gratuito,Broad Match,Active
+NEO SDR IA | Captação Direta,SDR IA Plug Play,free,Broad Match,Active
+NEO SDR IA | Captação Direta,SDR IA Plug Play,curso,Broad Match,Active
+NEO SDR IA | Captação Direta,SDR IA Plug Play,tutorial,Broad Match,Active
+NEO SDR IA | Captação Direta,SDR IA Plug Play,como fazer sdr,Phrase Match,Active
+NEO SDR IA | Captação Direta,SDR IA Plug Play,emprego sdr,Phrase Match,Active
+NEO SDR IA | Captação Direta,SDR IA Plug Play,vaga sdr,Phrase Match,Active
+NEO SDR IA | Captação Direta,SDR IA Plug Play,contratação sdr,Phrase Match,Active
+NEO SDR IA | Captação Direta,SDR IA Plug Play,salário sdr,Phrase Match,Active
+NEO SDR IA | Captação Direta,SDR IA Plug Play,o que é sdr,Phrase Match,Active
+NEO SDR IA | Captação Direta,SDR IA Plug Play,treinamento sdr,Phrase Match,Active
+NEO SDR IA | Captação Direta,SDR IA Plug Play,chatgpt,Broad Match,Active
+NEO SDR IA | Captação Direta,SDR IA Plug Play,open source,Broad Match,Active
+
+Campaign,Ad Group,Ad Type,Headline 1,Headline 2,Headline 3,Headline 4,Headline 5,Headline 6,Headline 7,Headline 8,Headline 9,Headline 10,Headline 11,Headline 12,Headline 13,Headline 14,Headline 15,Description 1,Description 2,Description 3,Description 4,Final URL,Display URL,Ad Status
+NEO SDR IA | Captação Direta,SDR IA Plug Play,Responsive Search Ad,Agente SDR IA 24/7,Operação SDR Plug & Play,Qualifique Leads com IA,SDR IA para Empresas,Resposta em Segundos,Nunca Perca um Lead,SDR Autônomo Inteligente,IA que Vende por Você,Agente SDR que Não Para,Implantação em 14 Dias,SDR IA sem Recrutamento,Leads Qualificados 24h,Zero Equipe SDR Humana,Escale Vendas com IA,Prospecção no Piloto Automático,NEØ:one qualifica leads no WhatsApp e entrega oportunidades prontas para fechar. Sem fila. Sem horário. Sem custo fixo de RH.,Pare de perder leads fora do horário comercial. O Agente SDR IA responde em segundos e qualifica com inteligência real.,Operação SDR completa ativa em 14 dias. Integração com WhatsApp + CRM + pipeline de qualificação orientado a dados.,Cada lead qualificado recebe atenção imediata. Taxa de resposta de 100% com SDR IA disponível 24h nos 7 dias da semana.,https://sdr.neoflowoff.agency,sdr.neoflowoff.agency/operacao-ia,Active
+NEO SDR IA | Captação Direta,Atendimento 24h WhatsApp IA,Responsive Search Ad,WhatsApp IA 24h Ativo,Bot Qualificador Inteligente,IA no WhatsApp para Leads,Atendimento Instantâneo IA,Nenhum Lead sem Resposta,WhatsApp Automatizado B2B,SDR no WhatsApp 24 Horas,Resposta em 10 Segundos,Qualificação no WhatsApp IA,Leads Atendidos na Hora,IA no Canal que Converte,WhatsApp como Motor de Venda,Automatize Seu WhatsApp Já,Converta Mais com IA no ZAP,IA Comercial no WhatsApp,NEØ:one opera no WhatsApp da sua empresa qualificando leads em tempo real. Sem delay. Sem script engessado. Sem equipe SDR.,Seu WhatsApp comercial nunca mais ficará sem resposta. IA qualifica filtra e entrega o lead pronto para o closer humano.,Integração WhatsApp + IA SDR ativa em 14 dias. O agente conversa qualifica e registra cada intenção de compra automaticamente.,Resposta instantânea no WhatsApp aumenta conversão em até 8x. Implante o Agente SDR IA e pare de perder vendas por demora.,https://sdr.neoflowoff.agency,sdr.neoflowoff.agency/whatsapp-ia,Active
+NEO SDR IA | Captação Direta,Concorrência Direta,Responsive Search Ad,Melhor SDR IA do Brasil,Alternativa ao SDR Humano,SDR IA com ROI Real,Agente IA Mais Inteligente,Troque RH por IA SDR,SDR IA em 14 Dias Ativo,Custo Fixo Zero de SDR,IA SDR Brasileira Nativa,Resultado Garantido SDR IA,SDR IA Plug & Play Real,Prospecção IA Avançada,Leads Qualificados Toda Hora,Agente SDR sem Turnover,Automação Comercial Inteligente,SDR IA com Implantação Rápida,Substitua o SDR humano por um agente de IA que trabalha 24/7 sem custo fixo sem férias e sem desligamento.,Enquanto concorrentes entregam bots a NEO entrega um agente SDR IA com cognição real e orientação a dados.,Implantação completa em 14 dias. ROI calculado antes de começar. Sem surpresa de custo. Sem contrato longo.,IA SDR ativa no WhatsApp + CRM. Qualificação real com proof of intention. Handoff humano no momento certo.,https://sdr.neoflowoff.agency,sdr.neoflowoff.agency/comparativo,Active
+NEO SDR IA | RLSA Remarketing,Visitantes Landing Page,Responsive Search Ad,Você Viu o NEØ:one Agindo?,SDR IA que Já Conhece Você,Volte e Ative Seu SDR IA,Agente SDR IA Esperando,Finalize Sua Operação SDR,SDR IA Pronto para Você,Retome Onde Parou,IA SDR Plug & Play Aguarda,Sua Venda Começa Agora,Ative o Agente SDR IA,14 Dias para Estar no Ar,Não Perca Mais Leads,SDR IA: Decida Agora,Comece Sua Operação SDR,Leads Te Esperando,Fale com Especialista Agora,Você visitou nossa vitrine. O Agente SDR IA NEØ:one está pronto para ser ativado na sua operação em 14 dias.,Cada dia sem SDR IA é receita perdida. Converse agora com nosso especialista via WhatsApp e ative sua operação.,Sua operação pode ter SDR IA ativa em 14 dias. Calculamos o ROI antes de começar. Sem risco. Fale agora.,Já calculou seu tempo e dinheiro perdidos sem SDR IA? Retorne e ative sua operação Plug & Play agora.,https://sdr.neoflowoff.agency,sdr.neoflowoff.agency/ativar,Active
+NEO SDR IA | RLSA Remarketing,Abandonou Calculadora,Responsive Search Ad,Calculou e Ficou Impressionado?,Seu Custo Real Está Calculado,Resultado da Calculadora SDR,Quanto Você Perde por Mês?,SDR IA Resolve Esse Custo,Ative e Pare de Perder,O Número Falou por Si,IA SDR = Custo Zero de SDR,Você Calculou. Agora Ative.,ROI Garantido com SDR IA,Sua Calculadora Diz Tudo,Custo de RH SDR Eliminado,Agente IA vs SDR Humano,Pare de Perder com SDR Humano,SDR IA com Garantia de ROI,A calculadora mostrou o impacto. Agora ative o Agente SDR IA e veja esses números se tornarem receita real.,Você já sabe quanto perde por mês sem SDR IA. A operação Plug & Play custa menos que um SDR humano júnior.,Calculou? Então já sabe que a NEO entrega ROI real. Fale com especialista agora e ative em 14 dias.,O número da calculadora é sua meta de recuperação. Com o Agente SDR IA você recupera isso no primeiro mês.,https://sdr.neoflowoff.agency/calculadora,sdr.neoflowoff.agency/calculadora,Active
+
+Campaign,Ad Group,Extension Type,Text,Final URL,Description,Call To Action
+NEO SDR IA | Captação Direta,ALL,Sitelink,Ver Plano de Implantação 14 Dias,https://sdr.neoflowoff.agency/oferta,Cronograma completo de ativação do SDR IA,
+NEO SDR IA | Captação Direta,ALL,Sitelink,Calcular Meu Custo de SDR Humano,https://sdr.neoflowoff.agency/calculadora,Descubra quanto você perde por mês,
+NEO SDR IA | Captação Direta,ALL,Sitelink,Falar com Especialista no WhatsApp,https://wa.me/5562994789032,Contato direto com equipe comercial NEO,
+NEO SDR IA | Captação Direta,ALL,Sitelink,Conhecer a Agência NEO FlowOff,https://sdr.neoflowoff.agency/agencia,Quem está por trás do Agente SDR IA,
+NEO SDR IA | Captação Direta,ALL,Callout,SDR IA 24/7 Sem Interrupção,,,
+NEO SDR IA | Captação Direta,ALL,Callout,Ativação em 14 Dias,,,
+NEO SDR IA | Captação Direta,ALL,Callout,Sem Contrato de Longo Prazo,,,
+NEO SDR IA | Captação Direta,ALL,Callout,ROI Calculado Antes de Começar,,,
+NEO SDR IA | Captação Direta,ALL,Callout,Integração WhatsApp + CRM,,,
+NEO SDR IA | Captação Direta,ALL,Callout,Proof of Intention (POI) Nativo,,,
+NEO SDR IA | Captação Direta,ALL,Structured Snippet,Integrações:,"WhatsApp | CRM | Meta Ads | n8n | Zapier | Slack",,
+NEO SDR IA | Captação Direta,ALL,Structured Snippet,Serviços:,"SDR IA Plug & Play | Qualificação Automática | Handoff Humano | Relatório de Pipeline",,
+NEO SDR IA | Captação Direta,ALL,Call Extension,+55 62 99478-9032,https://wa.me/5562994789032,,
+NEO SDR IA | Captação Direta,ALL,Lead Form Extension,Ativar SDR IA Agora,https://sdr.neoflowoff.agency,,Solicitar Diagnóstico Gratuito
+
+Campaign,Conversion Action,Category,Counting,Window,Value,Include In Conversions
+NEO SDR IA | Captação Direta,Clique WhatsApp CTA,Contact,One per click,30 days,350,Yes
+NEO SDR IA | Captação Direta,Engajamento Calculadora,Engagement,Every,14 days,80,Yes
+NEO SDR IA | Captação Direta,Lead Form Enviado,Submit lead form,One per click,30 days,500,Yes
+NEO SDR IA | Captação Direta,Abertura ChatBubble NEO,Engagement,Every,14 days,50,No
+NEO SDR IA | Captação Direta,Scroll 80% Landing Page,Engagement,Every,7 days,20,No
+NEO SDR IA | Captação Direta,Visita Página Oferta,Page view,One per click,30 days,120,Yes

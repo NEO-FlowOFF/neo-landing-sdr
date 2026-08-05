@@ -12,7 +12,7 @@ Version: v1.0.0
 
 ## ⟠ Visão Geral do Projeto
 
-O repositório `neo-landing-sdr` é a superfície pública de tração comercial, diagnóstico em tempo real e vitrine tecnológica da oferta **Operação SDR IA Plug & Play** e categoria **Agent SDR IA** do ecossistema `NEO-FlowOFF · neoflowoff.agency`.
+O repositório `neo-landing-sdr` é a superfície pública de tração comercial, diagnóstico em tempo real e vitrine tecnológica da categoria **Agent SDR IA** do ecossistema `NEO-FlowOFF · neoflowoff.agency`.
 
 Projetado para máxima conversão sem latência na borda, converte visitantes em leads qualificados e direciona o contato comercial primário para o WhatsApp oficial em `https://wa.me/5562994789032`.
 

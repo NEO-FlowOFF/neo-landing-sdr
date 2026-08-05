@@ -12,7 +12,7 @@ Version: v1.0.0
 
 ## ⟠ Contexto do Negócio e Tração (V1)
 
-O `neo-landing-sdr` é a vitrine tecnológica e superfície de tração comercial para a oferta **Operação SDR IA Plug & Play** e categoria **Agent SDR IA** da **neoflowoff.agency**.
+O `neo-landing-sdr` é a vitrine tecnológica e superfície de tração comercial para a categoria **Agent SDR IA** da **neoflowoff.agency**.
 
 Sua missão não é apenas apresentar informações estáticas ou enquadrar protótipos, mas provar imediatamente o valor da nossa tecnologia conversacional e arquitetura vetorial contínua com o agente operacional **NEØ:one**, direcionando leads qualificados para o handoff humano e diagnóstico comercial.
 
@@ -41,4 +41,4 @@ Sua missão não é apenas apresentar informações estáticas ou enquadrar prot
 ## ❖ Público-Alvo e Proposta de Valor
 
 * **Público:** Diretores Comerciais, CEOs e Fundadores de Operações Digitais/SaaS que sofrem com perda de leads fora do horário comercial ou lentidão de resposta.
-* **Proposta:** Operação SDR IA Plug & Play disponível 24/7, integrada aos canais oficiais de comunicação da empresa com resposta instantânea e qualificação orientada a dados (`proof of intention (POI)` ➔ `QUALIFICAÇÃO` ➔ `ATENDIMENTO HUMANO`).
+* **Proposta:** Agent SDR IA integrado aos canais oficiais da empresa, com qualificação orientada a dados (`proof of intention (POI)` ➤ `QUALIFICAÇÃO` ➤ `ATENDIMENTO HUMANO`).

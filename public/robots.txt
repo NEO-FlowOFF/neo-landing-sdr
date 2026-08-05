@@ -1,5 +1,5 @@
 # neoflowoff.agency — Canonical Robots & Crawler Policy
-# neoflowoff.agency / Operação SDR IA Plug & Play
+# neoflowoff.agency / Agent SDR IA
 
 User-agent: *
 Allow: /

@@ -1,5 +1,5 @@
 <!-- markdownlint-disable MD003 MD007 MD013 MD022 MD023 MD025 MD029 MD032 MD033 MD034 -->
-# OPERAÇÃO SDR IA PLUG & PLAY
+# Agent SDR IA — neo-landing-sdr
 
 ```text
 ========================================
@@ -14,7 +14,7 @@ Version: v1.0.0
 
 ## ⟠ Visão Geral
 
-O repositório **neo-landing-sdr** é a superfície pública de tração comercial, diagnóstico operacional em tempo real e vitrine arquitetural da oferta **Operação SDR IA Plug & Play** e da categoria **Agent SDR IA** da [neoflowoff.agency](https://neoflowoff.agency).
+O repositório **neo-landing-sdr** é a superfície pública de tração comercial, diagnóstico operacional em tempo real e vitrine arquitetural da categoria **Agent SDR IA** da [neoflowoff.agency](https://neoflowoff.agency).
 
 Projetada para máxima conversão e autoridade técnica sem enquadramentos de protótipo, a página atua como primeiro ponto de contato na Operação Tração (V1), qualificando visitantes através de diferenciais operacionais e encaminhando o lead para fechamento no agente de conversão autônomo **NEØ:one**.
 

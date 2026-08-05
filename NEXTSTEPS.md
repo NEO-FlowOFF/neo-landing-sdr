@@ -86,7 +86,7 @@ Este documento detalha o mapa de execução sequencial e operacional da vitrine 
 
 Para que a vitrine converta leads reais e opere com governança completa no ambiente canônico:
 
-* [x] **3.1. Injeção de Segredos no Cloudflare (`OPENAI_API_KEY`):** Cadastrar a chave `OPENAI_API_KEY` `OPENAI_MODEL=gpt-5.6-terra` no painel do Cloudflare Pages (`Settings > Environment variables > Production & Preview`) para que o `ChatBubble.astro` (`/api/chat`) execute o motor cognitivo do **NEØ:one** em produção.
+* [x] **3.1. Injeção de Segredos no Cloudflare (`OPENAI_API_KEY`):** Cadastrar a chave `OPENAI_API_KEY` `OPENAI_MODEL=gpt-5.6-sol` no painel do Cloudflare Pages (`Settings > Environment variables > Production & Preview`) para que o `ChatBubble.astro` (`/api/chat`) execute o motor cognitivo do **NEØ:one** em produção.
 * [ ] **3.2. Persistência e Handoff de Leads (`neo-event-ingestor` / Cloudflare D1 / KV):**
   * Modificar a rota de borda `/api/chat.ts` para que, ao identificar intenção qualificada (nome, telefone/WhatsApp e dor do cliente), os dados sejam persistidos em banco de borda (`Cloudflare D1` ou `KV`) ou disparados via webhook HTTP POST para o control plane (`neo-growth-system` / CRM / n8n).
 * [ ] **3.3. Rastreamento Client-Side (Meta Pixel + Roteamento Duplo):**

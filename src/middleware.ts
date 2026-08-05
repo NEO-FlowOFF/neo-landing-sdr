@@ -28,9 +28,9 @@ This site exposes a public landing experience for SDR AI orchestration and lead 
 - /termos : Terms of Service
 - /tratamento-dados : Data Processing Policy
 `,
-  '/oferta': `# NEØ:one — A Oferta & Implantação em 14 Dias
+  '/oferta': `# NEØ:one — Agent SDR IA & Cronograma de Implantação
 
-Detalhamento completo da implantação da Operação SDR IA Plug & Play por neoflowoff.agency.
+Detalhamento do Agent SDR IA implantado pela neoflowoff.agency.
 
 ## Cronograma de Implantação (Gantt - 14 Dias)
 - FASE 01 (Dias 1-3): Onboarding & Setup de Domínio (Configuração de DNS, SSL, DKIM e infraestrutura).

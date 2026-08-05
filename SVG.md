@@ -53,4 +53,4 @@ Definir a especificação visual canônica do banner SVG vetorial para o reposit
    * `◆ Meta CAPI & Server-side Conversion`
 4. **Rodapé / Identidade:**
    * Título em destaque: `neo-landing-sdr`
-   * Subtítulo: `Operação SDR IA Plug & Play · Superfície de Atendimento e Tração`
+   * Subtítulo: `Agent SDR IA · Superfície de Atendimento e Tração`
