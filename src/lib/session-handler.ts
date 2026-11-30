@@ -1,7 +1,7 @@
 /**
  * src/lib/session-handler.ts
  * Gerenciador unificado de sessão e rastreabilidade (UTMs, _fbp, _fbc, referrer, landing_url)
- * entre Landing Page (sdr.neoflowoff.agency), Widget Flutuante (/api/chat) e Tela Cheia (chat.neoflowoff.agency).
+ * entre a landing SDR, o widget flutuante e a rota /api/chat.
  */
 
 export interface SdrSessionPayload {

@@ -28,8 +28,8 @@ Este documento detalha os procedimentos de instalação, comandos de desenvolvim
   comercial e expectativa de handoff humano. O agente não deve informar
   horário, dia ou período na conversa. O timezone padrão é
   `America/Sao_Paulo` e pode ser alterado por `NEO_SDR_TIME_ZONE`.
-* **Contato Comercial Primário (CTAs):** `https://wa.me/5562994789032` (`whatsapp contact`)
-* **Experiência Fullscreen Secundária:** `https://chat.neoflowoff.agency` (`neoflowoff-chat-ui`)
+* **Contato Comercial Primário (CTAs):** `https://wa.me/5562992744565` (`whatsapp contact`)
+* **Diagnóstico pelo Rodapé:** `/#chat` abre o widget **NEØ:one**.
 * **Design System & Paleta Proporcional:**
   * `#000000` (~50%): Fundo principal e superfícies escuras profundas.
   * `#DEDDD3` (~40%): Superfícies de alto contraste, seções claras de apoio e tipografia principal.

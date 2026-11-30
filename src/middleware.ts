@@ -7,9 +7,8 @@ This site exposes a public landing experience for SDR AI orchestration and lead 
 
 ## Overview
 - Agent SDR IA: NEØ:one [Agent SDR IA]
-- Primary destination: https://wa.me/5562994789032
+- Primary destination: https://wa.me/5562992744565
 - Primary Chat Interface: Floating ChatBubble widget on landing page (/api/chat)
-- Secondary Fullscreen Experience: https://chat.neoflowoff.agency
 - API Chat Endpoint: /api/chat
 - Agent Discovery Manifest: /.well-known/agent-manifest.json
 - API Catalog: /.well-known/api-catalog.json

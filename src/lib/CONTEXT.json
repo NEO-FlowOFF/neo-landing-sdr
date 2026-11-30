@@ -181,24 +181,17 @@
   "contact": {
     "business_whatsapp": {
       "label": "WhatsApp Business neoflowoff.agency",
-      "number": "5562994789032",
-      "base_url": "https://wa.me/5562994789032",
+      "number": "5562992744565",
+      "base_url": "https://wa.me/5562992744565",
       "is_primary": true,
       "usage": "Destino padrão para dúvidas comerciais, serviços, orçamento, diagnóstico inicial e continuidade do atendimento."
     },
     "founder_whatsapp": {
-      "label": "Neo Mello",
-      "number": "5562982344801",
-      "base_url": "https://wa.me/5562982344801",
+      "label": "Contato com Neo Mello pelo WhatsApp comercial",
+      "number": "5562992744565",
+      "base_url": "https://wa.me/5562992744565",
       "is_primary": false,
       "usage": "Utilizar somente para oportunidades estratégicas, intenção comercial clara, projetos com contexto relevante, parcerias ou pedido explícito para falar com Neo Mello."
-    },
-    "agent_experience": {
-      "label": "Experiência completa Agent SDR IA",
-      "url": "https://chat.neoflowoff.agency",
-      "is_primary": false,
-      "estimated_usage_percentage": 5,
-      "usage": "Utilizar apenas quando fizer sentido demonstrar a experiência completa, aprofundar o diagnóstico pelo agente ou quando o visitante pedir para testar o Agent SDR IA."
     },
     "primary_email": "neo@neoprotocol.space",
     "secondary_email": "flowoff.mkt@gmail.com"
@@ -227,17 +220,6 @@
           "o projeto envolver arquitetura estratégica, integração complexa ou decisão executiva",
           "houver proposta de parceria",
           "a conversa indicar uma oportunidade relevante que justifique contato direto"
-        ]
-      },
-
-      "agent_experience": {
-        "priority": 3,
-        "maximum_expected_usage_percentage": 5,
-        "route_when": [
-          "o visitante quiser testar o Agent SDR IA",
-          "a demonstração da experiência completa for relevante para a decisão",
-          "o visitante precisar vivenciar um diagnóstico mais profundo",
-          "o assunto estiver diretamente relacionado à implementação do Agent SDR IA"
         ]
       }
     },

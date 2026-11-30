@@ -91,7 +91,7 @@ export function initConsoleSignature(): void {
     // 3. Telemetria e Convite para Arquitetura
     console.log(
       `%cNEØ:one Edge Telemetry:%c Operação ativa sob Cloudflare Pages + Edge Workers com isolamento.\n` +
-        `Diagnóstico e chat: %chttps://chat.neoflowoff.agency`,
+        `Diagnóstico e chat: %chttps://sdr.neoflowoff.agency/#chat`,
       codeStyle,
       textStyle,
       codeStyle,

@@ -6,7 +6,7 @@ export const GET = async ({ request }) => {
 
 This site exposes a public landing experience for SDR AI orchestration and lead capture, operating as a sovereign node under the Neo Protocol specification (NEØ Protocol).
 
-- Primary destination: https://wa.me/5562994789032
+- Primary destination: https://wa.me/5562992744565
 - Chat endpoint: /api/chat
 - Protocol specification: /NEO_PROTOCOL.md
 - Agent discovery: /.well-known/agent-manifest.json

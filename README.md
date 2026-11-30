@@ -30,8 +30,8 @@ A operação conecta três camadas centrais no ecossistema comercial através de
    * **Governança e Conformidade (`/privacidade`, `/termos`, `/tratamento-dados`):** Rotas institucionais e de conformidade LGPD.
    * **Atendimento na Borda (`ChatBubble.astro`):** Widget flutuante Glassmorphic com blur e saturação que atende na própria página consultando `/api/chat`.
 2. **Superfície de Conversão e Fechamento:**
-   * O contato comercial primário direciona o lead para o WhatsApp oficial em `https://wa.me/5562994789032`.
-   * A experiência fullscreen do **NEØ:one** em `https://chat.neoflowoff.agency` pode existir como rota secundária, especialmente no rodapé.
+   * O contato comercial primário direciona o lead para o WhatsApp oficial em `https://wa.me/5562992744565`.
+   * O rodapé abre o widget **NEØ:one** para diagnóstico na própria landing.
 3. **Persistência, Segurança e Telemetria (`neo-growth-system`):**
    * **Console Signature & Security (`src/lib/console-signature.ts`):** Assinatura executiva do arquiteto, alerta anti-engenharia social (Anti Self-XSS) e hook de telemetria visível no DevTools (`F12`).
    * **Blindagem Mobile:** Suporte nativo a *notches* e Dynamic Island (`viewport-fit=cover`), trava anti-deslocamento horizontal (`overflow-x: hidden`) e paddings reativos via `env(safe-area-inset-*)`.

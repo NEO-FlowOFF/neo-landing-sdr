@@ -2,7 +2,7 @@
 
 This site exposes a public landing experience for SDR AI orchestration and lead capture.
 
-- Primary destination: <https://wa.me/5562994789032>
+- Primary destination: <https://wa.me/5562992744565>
 - Second destination: <https://chat.neoflowoff.agency>
 - Chat endpoint: /api/chat
 - Agent discovery: /.well-known/agent-manifest.json

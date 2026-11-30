@@ -31,8 +31,8 @@ Sua missão não é apenas apresentar informações estáticas ou enquadrar prot
    * **Conformidade LGPD (`/privacidade`, `/termos`, `/tratamento-dados`):** Rotas institucionais e de governança de dados.
    * **Segurança e Blindagem Mobile:** Assinatura no DevTools (`console-signature.ts` com aviso Anti Self-XSS) e proteção contra overflow e *notches* (`viewport-fit=cover`, `overflow-x: hidden`, `env(safe-area-inset-*)`).
 2. **Superfície de Conversão e Fechamento:**
-   * O contato comercial primário direciona o visitante para o WhatsApp oficial em `https://wa.me/5562994789032`.
-   * A experiência dedicada em tela cheia do **NEØ:one** em `https://chat.neoflowoff.agency` permanece como rota secundária e demonstrativa.
+   * O contato comercial primário direciona o visitante para o WhatsApp oficial em `https://wa.me/5562992744565`.
+   * O diagnóstico do **NEØ:one** fica no widget da própria landing.
 3. **Motor Inclusivo de Eventos e Telemetria (`neo-growth-system`):**
    * Conecta conversões e rastreamentos de intenção ao CAPI da Meta para otimização contínua das campanhas, emitindo sinais de telemetria e segurança na borda.
 
